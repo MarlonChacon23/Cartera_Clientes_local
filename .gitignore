@@ -1,0 +1,19 @@
+# Base de datos local y archivos temporales de SQLite (nunca subir datos reales ni de prueba)
+data/*.sqlite
+data/*.sqlite-wal
+data/*.sqlite-shm
+data/*.sqlite.tmp
+data/backups/
+data/para_el_local/
+
+# Cache y archivos compilados de Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Entorno opcional portable y archivos del sistema operativo
+python_portable/
+node_modules/
+.DS_Store
+Thumbs.db
+*.log

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Balanceados DEC - Cartera de Clientes</title>
+  <link rel="icon" type="image/png" href="/images/favicon.png" />
+  <link rel="stylesheet" href="/css/variables.css" />
+  <link rel="stylesheet" href="/css/layout.css" />
+  <link rel="stylesheet" href="/css/components.css" />
+  <link rel="stylesheet" href="/css/pages.css" />
+</head>
+
+<body>
+  <div id="app" class="app-shell">
+    <aside id="sidebar" class="sidebar" aria-label="Menu principal">
+      <div class="sidebar-brand">
+        <div class="brand-logo" id="brandLogo"></div>
+        <div class="brand-info">
+          <strong id="sidebarBusinessName">Tienda Nutril</strong>
+          <span>Cartera de Clientes</span>
+        </div>
+      </div>
+
+      <nav class="sidebar-nav" id="sidebarNav"></nav>
+
+      <div class="sidebar-footer">
+        <div id="sidebarUserCard" class="sidebar-user-card"></div>
+        <button type="button" id="lockAppBtn" class="btn btn-secondary btn-sm btn-block hidden">
+          Cerrar sesion
+        </button>
+        <div class="sidebar-hint">Datos guardados en este equipo</div>
+      </div>
+    </aside>
+
+    <div id="sidebarBackdrop" class="sidebar-backdrop hidden"></div>
+
+    <div class="main-column">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button type="button" id="mobileMenuBtn" class="icon-btn mobile-only" aria-label="Abrir menu"></button>
+          <div>
+            <h1 id="pageTitle" class="page-title">Inicio</h1>
+            <p id="pageSubtitle" class="page-subtitle">Resumen general de tu cartera</p>
+          </div>
+        </div>
+        <div class="topbar-actions" id="topbarActions"></div>
+      </header>
+
+      <main id="pageContent" class="page-content"></main>
+    </div>
+  </div>
+
+  <!-- Contenedor de modales, pantalla de bloqueo PIN y notificaciones -->
+  <div id="modalRoot"></div>
+  <div id="pinOverlayRoot"></div>
+  <div id="toastRoot" class="toast-container" aria-live="polite"></div>
+
+  <script type="module" src="/js/main.js"></script>
+</body>
+
+</html>

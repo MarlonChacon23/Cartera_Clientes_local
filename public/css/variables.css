@@ -1,0 +1,99 @@
+:root {
+  /* Paleta corporativa Azul Marino + Dorado (identidad Balanceados DEC) */
+  --bg-app: #f4f6fa;
+  --bg-surface: #ffffff;
+  --bg-subtle: #f8fafc;
+  --bg-hover: #edf2f7;
+
+  --border: #e2e8f0;
+  --border-strong: #cbd5e1;
+
+  --text-main: #0f172a;
+  --text-secondary: #475569;
+  --text-muted: #64748b;
+
+  /* Acento principal (Azul corporativo suave y descansado) */
+  --primary: #2b599e;
+  --primary-hover: #21467e;
+  --primary-soft: #eff5fc;
+  --primary-border: #cde0f5;
+
+  /* Acento secundario (Dorado suave de la espiga) */
+  --gold: #dfa014;
+  --gold-bright: #f2b705;
+  --gold-soft: #fef9ea;
+  --gold-border: #f5df96;
+
+  /* Estados financieros claros */
+  --success: #15803d;
+  --success-bg: #ecfdf3;
+  --success-border: #bbf7d0;
+
+  --warning: #b45309;
+  --warning-bg: #fffbeb;
+  --warning-border: #fde68a;
+
+  --danger: #be123c;
+  --danger-bg: #fff1f2;
+  --danger-border: #fecdd3;
+
+  --info: #2b599e;
+  --info-bg: #eff5fc;
+  --info-border: #cde0f5;
+
+  /* Sombras y radios */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-pill: 999px;
+
+  --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.05);
+  --shadow-md: 0 6px 20px rgba(15, 37, 87, 0.08);
+  --shadow-lg: 0 18px 44px rgba(15, 23, 42, 0.18);
+
+  --sidebar-width: 256px;
+  --font-sans: "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg-app);
+  color: var(--text-main);
+  font-family: var(--font-sans);
+  font-size: 15px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+  font-size: inherit;
+}
+
+.tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+.hidden {
+  display: none !important;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
